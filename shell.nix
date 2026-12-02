@@ -2,12 +2,13 @@
 pkgs.mkShell {
   packages = with pkgs; [
     python311
-    poetry
+    uv
     direnv
     # Нативные библиотеки для wheel пакетов rasterio, shapely, Pillow
     pkg-config
     zlib
     libjpeg
+    expat
     gdal
     geos
     proj
@@ -39,6 +40,7 @@ pkgs.mkShell {
       pkgs.geos
       pkgs.proj
       pkgs.zlib
+      pkgs.expat
       pkgs.stdenv.cc.cc.lib
       pkgs.glib
       pkgs.fontconfig

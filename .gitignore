@@ -8,9 +8,6 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# C extensions
-*.so
-
 # Distribution / packaging
 .Python
 build/
@@ -60,10 +57,6 @@ cover/
 .pybuilder/
 target/
 
-# poetry
-poetry.lock
-
-.pdm.toml
 
 # PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
 __pypackages__/
